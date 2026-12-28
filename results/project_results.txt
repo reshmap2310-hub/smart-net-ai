@@ -1,0 +1,42 @@
+SMART NET AI - PROJECT RESULTS
+
+Project Title:
+Machine Learning-Based Network Congestion Prediction
+Using Simulated Traffic Data
+
+Algorithm:
+Random Forest Classifier
+
+Dataset:
+1000 Synthetic Network Traffic Samples
+
+Features:
+1. Bandwidth (Mbps)
+2. Packet Rate (packets/sec)
+3. Latency (ms)
+4. Packet Loss (%)
+
+Model Accuracy:
+99.5%
+
+Confusion Matrix:
+True Normal: 122
+False Congestion: 0
+False Normal: 1
+True Congestion: 77
+
+Evaluation:
+Classification Report generated successfully.
+
+Graph:
+results/confusion_matrix.png
+
+Dashboard:
+Streamlit
+
+Network Simulation:
+Mininet
+
+Conclusion:
+The trained Random Forest model successfully predicts
+network congestion for the tested synthetic traffic samples.
